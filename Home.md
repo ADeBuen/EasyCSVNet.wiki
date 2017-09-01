@@ -1,4 +1,4 @@
-Welcome to the easycsvnet wiki!
+Welcome to the <strong>easycsvnet</strong> wiki!
 
 This repo contains full code of <strong>EasyCSVNet 1.0</strong> project, a free and easy CSV importing and exporting library with XML definition support written in VB.Net.
 
